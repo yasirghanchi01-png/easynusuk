@@ -360,7 +360,9 @@
     { code:"NG-df44oFmD", name:"EasyNusuk user", country:"Pakistan", countryCode:"PK", live:true },
     { code:"NG-1kIF4aMV", name:"EasyNusuk user", country:"Indonesia", countryCode:"ID", live:true },
     { code:"NG-kJ990v2o", name:"EasyNusuk user", country:"Bangladesh", countryCode:"BD", live:true },
-    { code:"NG-wQRAw3IR", name:"EasyNusuk user", country:"Pakistan", countryCode:"PK", live:true }
+    { code:"NG-wQRAw3IR", name:"EasyNusuk user", country:"Pakistan", countryCode:"PK", live:true },
+    { code:"NG-5J4zGIup", name:"EasyNusuk user", country:"Other", countryCode:"", live:true },
+    { code:"NG-U5TUlb7V", name:"EasyNusuk user", country:"Pakistan", countryCode:"PK", live:true }
   ];
   var usedToday = 0, DAILY_LIMIT = 50, activeFilter = "All";
   function esc(s){ return String(s).replace(/[&<>"']/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }

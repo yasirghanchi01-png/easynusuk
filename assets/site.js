@@ -401,7 +401,9 @@
     {code:"NG-SIAk2aRM", name:"EasyNusuk user", country:"Other", countryCode:"", status:"Unverified", live:true},
     {code:"NG-5FKWvoPB", name:"EasyNusuk user", country:"Pakistan", countryCode:"PK", status:"Unverified", live:true},
     {code:"NG-XKk5PCTw", name:"EasyNusuk user", country:"Pakistan", countryCode:"PK", status:"Unverified", live:true},
-    {code:"NG-Yjap30QN", name:"EasyNusuk user", country:"Pakistan", countryCode:"PK", status:"Unverified", live:true}
+    {code:"NG-Yjap30QN", name:"EasyNusuk user", country:"Pakistan", countryCode:"PK", status:"Unverified", live:true},
+    {code:"NG-KGoeAd7H", name:"EasyNusuk user", country:"Bangladesh", countryCode:"BD", status:"Unverified", live:true},
+    {code:"NG-cikc7SwA", name:"EasyNusuk user", country:"Nigeria", countryCode:"NG", status:"Unverified", live:true}
   ];
   var usedToday = 0, DAILY_LIMIT = 50, activeFilter = "All";
   function esc(s){ return String(s).replace(/[&<>"']/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }
@@ -479,7 +481,7 @@
     });
   }
   /* On load, merge the live codes from the backend into the list already
-     built into the page (the same 247 real community codes are baked in, so
+     built into the page (the same 249 real community codes are baked in, so
      the page shows real, working codes instantly — even on a slow
      connection, and even if the backend fetch fails completely).
      The merge never removes the Featured codes or a code the visitor

@@ -406,7 +406,8 @@
     {code:"NG-wfpJY9VR", name:"EasyNusuk user", country:"Other", countryCode:"", status:"Unverified", live:true},
     {code:"NG-ypjSalyO", name:"EasyNusuk user", country:"Other", countryCode:"", status:"Unverified", live:true},
     {code:"NG-qBDMKJyh", name:"EasyNusuk user", country:"Pakistan", countryCode:"PK", status:"Unverified", live:true},
-    {code:"NG-rEky17ki", name:"EasyNusuk user", country:"Pakistan", countryCode:"PK", status:"Unverified", live:true}
+    {code:"NG-rEky17ki", name:"EasyNusuk user", country:"Pakistan", countryCode:"PK", status:"Unverified", live:true},
+    {code:"NG-Rr2aItVS", name:"EasyNusuk user", country:"Indonesia", countryCode:"ID", status:"Unverified", live:true}
   ];
   var usedToday = 0, DAILY_LIMIT = 50, activeFilter = "All";
   function esc(s){ return String(s).replace(/[&<>"']/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }
@@ -484,7 +485,7 @@
     });
   }
   /* On load, merge the live codes from the backend into the list already
-     built into the page (the same 252 real community codes are baked in, so
+     built into the page (the same 253 real community codes are baked in, so
      the page shows real, working codes instantly — even on a slow
      connection, and even if the backend fetch fails completely).
      The merge never removes the Featured codes or a code the visitor

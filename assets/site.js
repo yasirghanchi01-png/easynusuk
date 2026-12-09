@@ -379,7 +379,6 @@
     {code:"NG-dokYNjw5", name:"EasyNusuk user", country:"Indonesia", countryCode:"ID", live:true},
     {code:"NG-6dIl4ce5", name:"EasyNusuk user", country:"Pakistan", countryCode:"PK", live:true},
     {code:"NG-mtTwLXbn", name:"EasyNusuk user", country:"Pakistan", countryCode:"PK", live:true},
-    {code:"NG-yFX2Hb9l", name:"EasyNusuk user", country:"Pakistan", countryCode:"PK", live:true},
     {code:"NG-Je6SFaOQ", name:"EasyNusuk user", country:"Egypt", countryCode:"EG", live:true},
     {code:"NG-t3n3GtzR", name:"EasyNusuk user", country:"Pakistan", countryCode:"PK", live:true},
     {code:"NG-qpGILimv", name:"EasyNusuk user", country:"Pakistan", countryCode:"PK", live:true},
@@ -485,7 +484,7 @@
     });
   }
   /* On load, merge the live codes from the backend into the list already
-     built into the page (the same 253 real community codes are baked in, so
+     built into the page (the same 252 real community codes are baked in, so
      the page shows real, working codes instantly — even on a slow
      connection, and even if the backend fetch fails completely).
      The merge never removes the Featured codes or a code the visitor

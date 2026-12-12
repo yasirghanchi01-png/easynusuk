@@ -430,7 +430,10 @@
     {code:"NG-Zz7R8f9I", name:"EasyNusuk user", country:"Other", countryCode:"", status:"Unverified", live:true},
     {code:"NG-HWF9bYdB", name:"EasyNusuk user", country:"Other", countryCode:"", status:"Unverified", live:true},
     {code:"NG-ZEEfgiJy", name:"EasyNusuk user", country:"Other", countryCode:"", status:"Unverified", live:true},
-    {code:"NG-tNtpsWfU", name:"EasyNusuk user", country:"Other", countryCode:"", status:"Unverified", live:true}
+    {code:"NG-tNtpsWfU", name:"EasyNusuk user", country:"Other", countryCode:"", status:"Unverified", live:true},
+    {code:"NG-pxqQaiTZ", name:"EasyNusuk user", country:"Other", countryCode:"", status:"Unverified", live:true},
+    {code:"NG-MpparqSM", name:"EasyNusuk user", country:"Other", countryCode:"", status:"Unverified", live:true},
+    {code:"NG-OHtnFTbw", name:"EasyNusuk user", country:"Other", countryCode:"", status:"Unverified", live:true}
   ];
   var usedToday = 0, DAILY_LIMIT = 50, activeFilter = "All";
   function esc(s){ return String(s).replace(/[&<>"']/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }
@@ -508,7 +511,7 @@
     });
   }
   /* On load, merge the live codes from the backend into the list already
-     built into the page (the same 276 real community codes are baked in, so
+     built into the page (the same 279 real community codes are baked in, so
      the page shows real, working codes instantly — even on a slow
      connection, and even if the backend fetch fails completely).
      The merge never removes the Featured codes or a code the visitor

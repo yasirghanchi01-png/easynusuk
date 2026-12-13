@@ -195,7 +195,6 @@
     {code:"NG-OF8II3LU", name:"nusukkey.com", country:"Saudi Arabia", countryCode:"SA", status:"Unverified", live:true},
     {code:"NG-11GBMR4J", name:"nusukkey.com", country:"Kuwait", countryCode:"KW", status:"Unverified", live:true},
     {code:"NG-8UULBLUF", name:"nusukkey.com", country:"Egypt", countryCode:"EG", status:"Unverified", live:true},
-    {code:"NG-4UKWRLBL", name:"nusukkey.com", country:"Malaysia", countryCode:"MY", status:"Unverified", live:true},
     {code:"NG-PkKZWK8B", name:"EasyNusuk user", country:"Bangladesh", countryCode:"BD", status:"Unverified", live:true},
     {code:"NG-DkJSDpLD", name:"EasyNusuk user", country:"Bangladesh", countryCode:"BD", status:"Unverified", live:true},
     {code:"NG-wSOHqbVo", name:"EasyNusuk user", country:"Bangladesh", countryCode:"BD", status:"Unverified", live:true},
@@ -433,7 +432,13 @@
     {code:"NG-tNtpsWfU", name:"EasyNusuk user", country:"Other", countryCode:"", status:"Unverified", live:true},
     {code:"NG-pxqQaiTZ", name:"EasyNusuk user", country:"Other", countryCode:"", status:"Unverified", live:true},
     {code:"NG-MpparqSM", name:"EasyNusuk user", country:"Other", countryCode:"", status:"Unverified", live:true},
-    {code:"NG-OHtnFTbw", name:"EasyNusuk user", country:"Other", countryCode:"", status:"Unverified", live:true}
+    {code:"NG-OHtnFTbw", name:"EasyNusuk user", country:"Other", countryCode:"", status:"Unverified", live:true},
+    {code:"NG-fg8wLH8h", name:"EasyNusuk user", country:"Other", countryCode:"", status:"Unverified", live:true},
+    {code:"NG-Fcx4zauK", name:"EasyNusuk user", country:"Other", countryCode:"", status:"Unverified", live:true},
+    {code:"NG-ynq4fCTN", name:"EasyNusuk user", country:"Other", countryCode:"", status:"Unverified", live:true},
+    {code:"NG-IFQMBHGh", name:"EasyNusuk user", country:"Other", countryCode:"", status:"Unverified", live:true},
+    {code:"NG-OcyE0KxP", name:"EasyNusuk user", country:"Other", countryCode:"", status:"Unverified", live:true},
+    {code:"NG-vCJ2jfxr", name:"EasyNusuk user", country:"Other", countryCode:"", status:"Unverified", live:true}
   ];
   var usedToday = 0, DAILY_LIMIT = 50, activeFilter = "All";
   function esc(s){ return String(s).replace(/[&<>"']/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }
@@ -511,7 +516,7 @@
     });
   }
   /* On load, merge the live codes from the backend into the list already
-     built into the page (the same 279 real community codes are baked in, so
+     built into the page (the same 284 real community codes are baked in, so
      the page shows real, working codes instantly — even on a slow
      connection, and even if the backend fetch fails completely).
      The merge never removes the Featured codes or a code the visitor

@@ -456,7 +456,12 @@
     {code:"NG-fJ0E98na", name:"EasyNusuk user", country:"Other", countryCode:"", status:"Unverified", live:true},
     {code:"NG-K5q3jTZX", name:"EasyNusuk user", country:"Other", countryCode:"", status:"Unverified", live:true},
     {code:"NG-X7xVxhRo", name:"EasyNusuk user", country:"Egypt", countryCode:"EG", status:"Unverified", live:true},
-    {code:"NG-ZNhjC4dL", name:"EasyNusuk user", country:"Pakistan", countryCode:"PK", status:"Unverified", live:true}
+    {code:"NG-ZNhjC4dL", name:"EasyNusuk user", country:"Pakistan", countryCode:"PK", status:"Unverified", live:true},
+    {code:"NG-1iLXvdf9", name:"EasyNusuk user", country:"Pakistan", countryCode:"PK", status:"Unverified", live:true},
+    {code:"NG-mrAzma8p", name:"EasyNusuk user", country:"Boshqa", countryCode:"", status:"Unverified", live:true},
+    {code:"NG-XF9wz3Pt", name:"EasyNusuk user", country:"Other", countryCode:"", status:"Unverified", live:true},
+    { code: "NG-wvKRYx9h", name: "EasyNusuk user", country: "Indonesia", countryCode: "ID", status: "Unverified", live: true },
+    { code: "NG-BaFJzCTf", name: "EasyNusuk user", country: "Pakistan", countryCode: "PK", status: "Unverified", live: true }
   ];
   var usedToday = 0, DAILY_LIMIT = 50, activeFilter = "All";
   function esc(s){ return String(s).replace(/[&<>"']/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }

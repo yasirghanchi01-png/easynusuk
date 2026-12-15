@@ -169,7 +169,6 @@
     {code:"NG-fvlYyHhd", name:"umrahcodes.click", country:"Other", countryCode:"", status:"Unverified", live:true},
     {code:"NG-ZiqRWvwe", name:"umrahcodes.click", country:"Other", countryCode:"", status:"Unverified", live:true},
     {code:"NG-jK7U4cdd", name:"umrahcodes.click", country:"Other", countryCode:"", status:"Unverified", live:true},
-    {code:"NG-c9rA7DJH", name:"umrahcodes.click", country:"Other", countryCode:"", status:"Unverified", live:true},
     {code:"NG-b974VVeP", name:"umrahcodes.click", country:"Other", countryCode:"", status:"Unverified", live:true},
     {code:"NG-GTqkdX1D", name:"umrahcodes.click", country:"Other", countryCode:"", status:"Unverified", live:true},
     {code:"NG-wYApFRqd", name:"umrahcodes.click", country:"Other", countryCode:"", status:"Unverified", live:true},
@@ -289,7 +288,6 @@
     {code:"NG-UMsc0g2Y", name:"EasyNusuk user", country:"Other", countryCode:"", status:"Unverified", live:true},
     {code:"NG-YRCDKtsP", name:"EasyNusuk user", country:"Pakistan", countryCode:"PK", status:"Unverified", live:true},
     {code:"NG-YbtruJvK", name:"EasyNusuk user", country:"Pakistan", countryCode:"PK", status:"Unverified", live:true},
-    {code:"NG-4b44eMFr", name:"EasyNusuk user", country:"India", countryCode:"IN", status:"Unverified", live:true},
     {code:"NG-FaRmnsvn", name:"EasyNusuk user", country:"Egypt", countryCode:"EG", status:"Unverified", live:true},
     {code:"NG-URfaWiit", name:"EasyNusuk user", country:"Pakistan", countryCode:"PK", status:"Unverified", live:true},
     {code:"NG-9TUd12p5", name:"EasyNusuk user", country:"Egypt", countryCode:"EG", status:"Unverified", live:true},
@@ -461,7 +459,14 @@
     {code:"NG-mrAzma8p", name:"EasyNusuk user", country:"Boshqa", countryCode:"", status:"Unverified", live:true},
     {code:"NG-XF9wz3Pt", name:"EasyNusuk user", country:"Other", countryCode:"", status:"Unverified", live:true},
     { code: "NG-wvKRYx9h", name: "EasyNusuk user", country: "Indonesia", countryCode: "ID", status: "Unverified", live: true },
-    { code: "NG-BaFJzCTf", name: "EasyNusuk user", country: "Pakistan", countryCode: "PK", status: "Unverified", live: true }
+    { code: "NG-BaFJzCTf", name: "EasyNusuk user", country: "Pakistan", countryCode: "PK", status: "Unverified", live: true },
+    {code:"NG-xy0XniBV", name:"EasyNusuk user", country:"Other", countryCode:"", status:"Unverified", live:true},
+    {code:"NG-ZtMxLiH7", name:"EasyNusuk user", country:"Pakistan", countryCode:"PK", status:"Unverified", live:true},
+    {code:"NG-aFGX3Zr8", name:"EasyNusuk user", country:"Malaysia", countryCode:"MY", status:"Unverified", live:true},
+    {code:"NG-dUGak4bA", name:"EasyNusuk user", country:"Other", countryCode:"", status:"Unverified", live:true},
+    {code:"NG-mpZmS5Wy", name:"EasyNusuk user", country:"Pakistan", countryCode:"PK", status:"Unverified", live:true},
+    {code:"NG-zTEPNuK9", name:"EasyNusuk user", country:"Other", countryCode:"", status:"Unverified", live:true},
+    {code:"NG-ejdg03EX", name:"EasyNusuk user", country:"Pakistan", countryCode:"PK", status:"Unverified", live:true}
   ];
   var usedToday = 0, DAILY_LIMIT = 50, activeFilter = "All";
   function esc(s){ return String(s).replace(/[&<>"']/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }

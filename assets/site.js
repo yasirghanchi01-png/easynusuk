@@ -467,7 +467,14 @@
     {code:"NG-zTEPNuK9", name:"EasyNusuk user", country:"Other", countryCode:"", status:"Unverified", live:true},
     {code:"NG-ejdg03EX", name:"EasyNusuk user", country:"Pakistan", countryCode:"PK", status:"Unverified", live:true},
     {code:"NG-gheiF3cr", name:"EasyNusuk user", country:"Pakistan", countryCode:"PK", status:"Unverified", live:true},
-    {code:"NG-yvOUNunN", name:"EasyNusuk user", country:"Pakistan", countryCode:"PK", status:"Unverified", live:true}
+    {code:"NG-yvOUNunN", name:"EasyNusuk user", country:"Pakistan", countryCode:"PK", status:"Unverified", live:true},
+    {code:"NG-9YTGbpIV", name:"EasyNusuk user", country:"Other", countryCode:"", status:"Unverified", live:true},
+    {code:"NG-I99w6i8M", name:"EasyNusuk user", country:"Indonesia", countryCode:"ID", status:"Unverified", live:true},
+    {code:"NG-zbHqY721", name:"EasyNusuk user", country:"Indonesia", countryCode:"ID", status:"Unverified", live:true},
+    {code:"NG-l99w6i8M", name:"EasyNusuk user", country:"Indonesia", countryCode:"ID", status:"Unverified", live:true},
+    {code:"NG-2h2xbePz", name:"EasyNusuk user", country:"Pakistan", countryCode:"PK", status:"Unverified", live:true},
+    {code:"NG-oYdq4ZNB", name:"EasyNusuk user", country:"Pakistan", countryCode:"PK", status:"Unverified", live:true},
+    {code:"NG-MsEzH8De", name:"EasyNusuk user", country:"Other", countryCode:"", status:"Unverified", live:true}
   ];
   var usedToday = 0, DAILY_LIMIT = 50, activeFilter = "All";
   function esc(s){ return String(s).replace(/[&<>"']/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }

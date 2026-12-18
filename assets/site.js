@@ -184,7 +184,6 @@
     {code:"NG-06Pz7Hon", name:"umrahcodes.click", country:"Other", countryCode:"", status:"Unverified", live:true},
     {code:"NG-07NE89MZ", name:"umrahcodes.click", country:"Other", countryCode:"", status:"Unverified", live:true},
     {code:"NG-M7RDGWBA", name:"nusukkey.com", country:"United Arab Emirates", countryCode:"AE", status:"Unverified", live:true},
-    {code:"NG-RILR63AK", name:"nusukkey.com", country:"Bangladesh", countryCode:"BD", status:"Unverified", live:true},
     {code:"NG-5VQBJF42", name:"nusukkey.com", country:"Kuwait", countryCode:"KW", status:"Unverified", live:true},
     {code:"NG-8YXAK41U", name:"nusukkey.com", country:"Malaysia", countryCode:"MY", status:"Unverified", live:true},
     {code:"NG-LMZFOGCE", name:"nusukkey.com", country:"Egypt", countryCode:"EG", status:"Unverified", live:true},
@@ -481,7 +480,12 @@
     {code:"NG-K5q3jT2X", name:"EasyNusuk user", country:"Pakistan", countryCode:"PK", status:"Unverified", live:true},
     {code:"NG-7kdgEkNL", name:"EasyNusuk user", country:"Pakistan", countryCode:"PK", status:"Unverified", live:true},
     {code:"NG-niNTrqI5", name:"EasyNusuk user", country:"Pakistan", countryCode:"PK", status:"Unverified", live:true},
-    {code:"NG-rHDZMBOW", name:"EasyNusuk user", country:"Pakistan", countryCode:"PK", status:"Unverified", live:true}
+    {code:"NG-rHDZMBOW", name:"EasyNusuk user", country:"Pakistan", countryCode:"PK", status:"Unverified", live:true},
+    {code:"NG-Zr7RxmkM", name:"EasyNusuk user", country:"Pakistan", countryCode:"PK", status:"Unverified", live:true},
+    {code:"NG-ZxSYH9qM", name:"EasyNusuk user", country:"Other", countryCode:"", status:"Unverified", live:true},
+    {code:"NG-dQMZi5rQ", name:"EasyNusuk user", country:"Other", countryCode:"", status:"Unverified", live:true},
+    {code:"NG-pu2R8PcP", name:"EasyNusuk user", country:"Bangladesh", countryCode:"BD", status:"Unverified", live:true},
+    {code:"NG-Tcc10rsC", name:"EasyNusuk user", country:"Other", countryCode:"", status:"Unverified", live:true}
   ];
   var usedToday = 0, DAILY_LIMIT = 50, activeFilter = "All";
   function esc(s){ return String(s).replace(/[&<>"']/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }

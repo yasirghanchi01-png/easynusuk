@@ -146,6 +146,7 @@
   /* reveal animation */
   .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
   .reveal.in{opacity:1;transform:none}
+  @media (max-width:860px){.reveal{opacity:1;transform:none}}
 
   /* featured + codes */
   .featured-band{background:linear-gradient(180deg,var(--gold-pale),transparent 135%);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:40px;padding:40px 0 34px}

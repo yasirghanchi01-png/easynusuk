@@ -1,0 +1,448 @@
+# EasyNusuk
+
+> Free Hajj and Umrah guides, duas and azkar, Namaz times, Qibla finder, and 339 articles for pilgrims, in simple English. EasyNusuk is an independent community website, not affiliated with the official Nusuk app or the Saudi Ministry of Hajj and Umrah. Community Nusuk key codes from the season that ended 20 December 2026 are kept for reference only.
+
+## Main pages
+
+- [Homepage](https://easynusuk.com/): guides, azkar, Namaz times, Qibla, Q&A, quiz
+- [About EasyNusuk](https://easynusuk.com/about/)
+- [Privacy Policy](https://easynusuk.com/privacy/)
+- [Sitemap](https://easynusuk.com/sitemap.xml)
+
+## Umrah articles
+
+- [Umrah Cost from London: 2027 Packages, Flights and Total Budget in GBP](https://easynusuk.com/articles/umrah-cost-from-london/)
+- [Umrah Cost from New York: 2027 Packages, Flights and Total Budget in USD](https://easynusuk.com/articles/umrah-cost-from-new-york/)
+- [Talbiyah: Labbayk Allahumma Labbayk, the Full Words, Meaning and When to Stop](https://easynusuk.com/articles/talbiyah/)
+- [Halq or Taqsir: Shaving or Trimming Your Hair After Umrah and Hajj](https://easynusuk.com/articles/halq-taqsir/)
+- [Rukn al-Yamani (Yemeni Corner): Why Pilgrims Touch It and the Dua After It](https://easynusuk.com/articles/rukn-al-yamani-yemeni-corner/)
+- [Maqam Ibrahim: The Footprint Stone and the Two Rakah After Tawaf](https://easynusuk.com/articles/maqam-ibrahim-footprint/)
+- [Multazam: The Place Between the Black Stone and the Kaaba Door Where Dua Is Answered](https://easynusuk.com/articles/multazam-dua-place/)
+- [Hajar al-Aswad (Black Stone): History, Hadith and How to Reach It in Tawaf](https://easynusuk.com/articles/hajar-al-aswad-black-stone/)
+- [Umrah Cost from Turkey: 2026/2027 Prices, Visa and Flights](https://easynusuk.com/articles/umrah-cost-from-turkey/)
+- [Umrah Cost from Morocco: 2026/2027 Prices, Visa and Flights](https://easynusuk.com/articles/umrah-cost-from-morocco/)
+- [Umrah Cost from Indonesia: 2026/2027 Prices, Visa and Flights](https://easynusuk.com/articles/umrah-cost-from-indonesia/)
+- [Umrah Cost from Malaysia: 2026/2027 Prices, Visa and Flights](https://easynusuk.com/articles/umrah-cost-from-malaysia/)
+- [Umrah Cost from Ghana: 2026/2027 Prices, Visa and Flights](https://easynusuk.com/articles/umrah-cost-from-ghana/)
+- [Umrah Cost from Egypt: 2026/2027 Prices, Visa and Flights](https://easynusuk.com/articles/umrah-cost-from-egypt/)
+- [Umrah Cost from South Africa: 2026/2027 Prices, Visa and Flights](https://easynusuk.com/articles/umrah-cost-from-south-africa/)
+- [Umrah Cost from Nigeria: 2026/2027 Prices, Visa and Flights](https://easynusuk.com/articles/umrah-cost-from-nigeria/)
+- [Umrah Cost from Zimbabwe: 2026/2027 Prices, Visa and Flights](https://easynusuk.com/articles/umrah-cost-from-zimbabwe/)
+- [Umrah Cost from Mozambique: 2026/2027 Prices, Visa and Flights](https://easynusuk.com/articles/umrah-cost-from-mozambique/)
+- [Umrah Cost from Tanzania: 2026/2027 Prices, Visa and Flights](https://easynusuk.com/articles/umrah-cost-from-tanzania/)
+- [Umrah Cost from Zambia: 2026/2027 Prices, Visa and Flights](https://easynusuk.com/articles/umrah-cost-from-zambia/)
+- [Umrah Cost from Uganda: 2026/2027 Prices, Visa and Flights](https://easynusuk.com/articles/umrah-cost-from-uganda/)
+- [Umrah Cost from Kenya: 2026/2027 Prices, Visa and Flights](https://easynusuk.com/articles/umrah-cost-from-kenya/)
+- [Umrah Cost from Burundi: 2026/2027 Prices, Visa and Flights](https://easynusuk.com/articles/umrah-cost-from-burundi/)
+- [Umrah Cost from Rwanda: 2026/2027 Prices, Visa and Flights](https://easynusuk.com/articles/umrah-cost-from-rwanda/)
+- [Umrah Cost from Central African Republic: 2026/2027 Prices, Visa and Flights](https://easynusuk.com/articles/umrah-cost-from-central-african-republic/)
+- [Umrah Cost from DR Congo: 2026/2027 Prices, Visa and Flights](https://easynusuk.com/articles/umrah-cost-from-dr-congo/)
+- [Umrah Cost from Congo: 2026/2027 Prices, Visa and Flights](https://easynusuk.com/articles/umrah-cost-from-congo/)
+- [Umrah Cost from Equatorial Guinea: 2026/2027 Prices, Visa and Flights](https://easynusuk.com/articles/umrah-cost-from-equatorial-guinea/)
+- [Umrah Cost from Chad: 2026/2027 Prices, Visa and Flights](https://easynusuk.com/articles/umrah-cost-from-chad/)
+- [Umrah Cost from Gabon: 2026/2027 Prices, Visa and Flights](https://easynusuk.com/articles/umrah-cost-from-gabon/)
+- [Umrah Cost from Angola: 2026/2027 Prices, Visa and Flights](https://easynusuk.com/articles/umrah-cost-from-angola/)
+- [Umrah Cost from Cameroon: 2026/2027 Prices, Visa and Flights](https://easynusuk.com/articles/umrah-cost-from-cameroon/)
+- [Umrah Cost from Namibia: 2026/2027 Prices, Visa and Flights](https://easynusuk.com/articles/umrah-cost-from-namibia/)
+- [Umrah Cost from Malawi: 2026/2027 Prices, Visa and Flights](https://easynusuk.com/articles/umrah-cost-from-malawi/)
+- [Umrah Cost from New Zealand: 2026/2027 Prices, Packages and Tips](https://easynusuk.com/articles/umrah-cost-from-new-zealand/)
+- [Umrah Cost from Botswana: 2026/2027 Prices, Visa and Flights](https://easynusuk.com/articles/umrah-cost-from-botswana/)
+- [Umrah Cost from Australia: 2026/2027 Prices, Packages and Tips](https://easynusuk.com/articles/umrah-cost-from-australia/)
+- [Umrah in Muharram: Virtues, Ashura and Practical Guide](https://easynusuk.com/articles/umrah-in-muharram/)
+- [Umrah Cost from Canada: 2026/2027 Prices, Packages and Tips](https://easynusuk.com/articles/umrah-cost-from-canada/)
+- [Umrah Cost from USA: 2026/2027 Prices, Packages and Tips](https://easynusuk.com/articles/umrah-cost-from-usa/)
+- [Umrah Cost from UK: 2026/2027 Prices, Packages and Tips](https://easynusuk.com/articles/umrah-cost-from-uk/)
+- [Umrah from Mayotte: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-mayotte/)
+- [Umrah from Seychelles: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-seychelles/)
+- [Umrah from Réunion: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-reunion/)
+- [Umrah from Mauritius: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-mauritius/)
+- [Umrah from Comoros: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-comoros/)
+- [Umrah from Mozambique: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-mozambique/)
+- [Umrah from Madagascar: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-madagascar/)
+- [Umrah from Zambia: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-zambia/)
+- [Umrah from Zimbabwe: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-zimbabwe/)
+- [Umrah from South Sudan: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-south-sudan/)
+- [Umrah from Eritrea: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-eritrea/)
+- [Umrah from Djibouti: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-djibouti/)
+- [Umrah from Sudan: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-sudan/)
+- [Umrah from Burundi: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-burundi/)
+- [Umrah from Somalia: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-somalia/)
+- [Umrah from Uganda: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-uganda/)
+- [Umrah from Rwanda: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-rwanda/)
+- [Umrah from Ethiopia: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-ethiopia/)
+- [Umrah from Tanzania: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-tanzania/)
+- [Umrah in Rajab: Virtues, Crowds and Practical Tips for 1448H](https://easynusuk.com/articles/umrah-in-rajab/)
+- [Umrah from Mauritania: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-mauritania/)
+- [Umrah from Guinea-Bissau: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-guinea-bissau/)
+- [Umrah from Cape Verde: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-cape-verde/)
+- [Umrah from Benin: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-benin/)
+- [Umrah from Gambia: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-gambia/)
+- [Umrah from Niger: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-niger/)
+- [Umrah from Togo: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-togo/)
+- [Umrah from Liberia: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-liberia/)
+- [Umrah from Burkina Faso: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-burkina-faso/)
+- [Umrah from Sierra Leone: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-sierra-leone/)
+- [Umrah from Ivory Coast: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-ivory-coast/)
+- [Umrah from Mali: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-mali/)
+- [Umrah from Guinea: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-guinea/)
+- [Umrah from Senegal: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-senegal/)
+- [Umrah from Ghana: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-ghana/)
+- [Umrah from Guyana: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-guyana/)
+- [Umrah from Suriname: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-suriname/)
+- [Umrah from Paraguay: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-paraguay/)
+- [Umrah from Uruguay: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-uruguay/)
+- [Umrah from Venezuela: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-venezuela/)
+- [Umrah from Bolivia: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-bolivia/)
+- [Umrah from Ecuador: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-ecuador/)
+- [Umrah from Peru: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-peru/)
+- [Umrah from Chile: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-chile/)
+- [Umrah from Colombia: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-colombia/)
+- [Umrah from Argentina: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-argentina/)
+- [Tawaf Duas: What to Recite in Each Round (Authentic Guide)](https://easynusuk.com/articles/tawaf-duas/)
+- [Umrah from Bahrain: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-bahrain/)
+- [Umrah from Brazil: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-brazil/)
+- [Umrah from Kuwait: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-kuwait/)
+- [Umrah from Oman: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-oman/)
+- [Umrah from UAE: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-uae/)
+- [Umrah from Qatar: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-qatar/)
+- [Umrah 2027: Dates, Costs and How to Plan Early](https://easynusuk.com/articles/umrah-2027-dates-costs-planning/)
+- [Sa'i Between Safa and Marwah: A Complete Guide for Umrah Pilgrims](https://easynusuk.com/articles/sai-safa-marwah-guide/)
+- [Umrah from Tunisia: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-tunisia/)
+- [Umrah from Russia: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-russia/)
+- [Umrah from Algeria: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-algeria/)
+- [Umrah from South Korea: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-south-korea/)
+- [Umrah from Kyrgyzstan: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-kyrgyzstan/)
+- [Umrah from Kazakhstan: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-kazakhstan/)
+- [Umrah from Uzbekistan: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-uzbekistan/)
+- [Umrah from China: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-china/)
+- [Umrah from Japan: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-japan/)
+- [Umrah from Thailand: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-thailand/)
+- [Umrah from Vietnam: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-vietnam/)
+- [Umrah from Philippines: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-philippines/)
+- [Umrah for Elderly Pilgrims: Wheelchairs, Health and Pacing Guide](https://easynusuk.com/articles/umrah-elderly-pilgrims/)
+- [Umrah from Sri Lanka: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-sri-lanka/)
+- [Umrah from Nepal: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-nepal/)
+- [Umrah from Singapore: Visa, Flights and Costs for First-Timers](https://easynusuk.com/articles/umrah-from-singapore/)
+- [Umrah in Dhul Hijjah: What You Can (and Cannot) Do During the Hajj Days](https://easynusuk.com/articles/umrah-in-dhul-hijjah/)
+- [Umrah in Dhul Qa'dah: The Quiet Month When the Season Closes](https://easynusuk.com/articles/umrah-in-dhul-qadah/)
+- [Umrah Stopover via Dubai, Qatar or Turkey: Turn Your Layover into a Mini Trip](https://easynusuk.com/articles/umrah-stopover-dubai-qatar-turkey/)
+- [Umrah in Shawwal: What Changes After Ramadan](https://easynusuk.com/articles/umrah-in-shawwal/)
+- [Umrah in Winter (December to February): Weather, Crowds and What to Pack](https://easynusuk.com/articles/umrah-in-winter/)
+- [How to Perform Umrah Step by Step (Complete Guide for First-Timers)](https://easynusuk.com/articles/how-to-perform-umrah-step-by-step/)
+- [How to Avoid Umrah Package Scams (Check Before You Pay)](https://easynusuk.com/articles/avoid-umrah-package-scams/)
+- [Umrah Visa for Children: Age Rules, Documents and Fees for Families](https://easynusuk.com/articles/umrah-visa-children/)
+- [Umrah with a Baby or Toddler: A Practical Guide for Parents](https://easynusuk.com/articles/umrah-baby-toddler/)
+- [Umrah Money Tips: Cash, Cards and Riyal in Saudi Arabia](https://easynusuk.com/articles/umrah-money-tips/)
+- [Umrah with High Blood Pressure: Medication, Heat and Safety Tips](https://easynusuk.com/articles/umrah-high-blood-pressure/)
+- [Umrah with Kidney Disease: Dialysis, Travel and Care Tips](https://easynusuk.com/articles/umrah-kidney-disease/)
+- [Lost Passport During Umrah: What to Do Step by Step](https://easynusuk.com/articles/lost-passport-umrah/)
+- [Umrah with Heart Disease: Safe Travel Tips for Cardiac Patients](https://easynusuk.com/articles/umrah-heart-disease/)
+- [Umrah with Asthma: Breathing Safely in Heat and Crowds](https://easynusuk.com/articles/umrah-asthma/)
+- [Can You Extend an Umrah Visa? Rules, Overstay Fines and What to Do Instead](https://easynusuk.com/articles/umrah-visa-extension/)
+- [Umrah Badal: How to Perform Umrah on Behalf of Someone Else](https://easynusuk.com/articles/umrah-badal/)
+- [Second Umrah in One Trip: How to Do Another Umrah from Masjid Aisha (Tan'eem)](https://easynusuk.com/articles/second-umrah-taneem/)
+- [Umrah with Diabetes: Medication, Insulin and Safety Tips for Pilgrims](https://easynusuk.com/articles/umrah-with-diabetes/)
+- [Umrah During Pregnancy: Rules, Safety and Practical Tips](https://easynusuk.com/articles/umrah-during-pregnancy/)
+- [How Long Does Umrah Take? A Realistic Timing Guide](https://easynusuk.com/articles/how-long-does-umrah-take/)
+- [Umrah in Summer Heat: Staying Safe in Makkah and Madinah](https://easynusuk.com/articles/umrah-summer-heat-safety/)
+- [Menstruation During Umrah: What Women Can and Cannot Do](https://easynusuk.com/articles/menstruation-during-umrah/)
+- [Tawaf al-Wada (Farewell Tawaf): Rules, Duas and Common Mistakes](https://easynusuk.com/articles/tawaf-al-wada-farewell/)
+- [Ihram for Women — Rules, What to Wear & Common Mistakes](https://easynusuk.com/articles/ihram-for-women/)
+- [Umrah from Kosovo — Visa & Flights Guide](https://easynusuk.com/articles/umrah-from-kosovo/)
+- [Umrah from Bosnia and Herzegovina — Visa & Flights Guide](https://easynusuk.com/articles/umrah-from-bosnia/)
+- [Umrah from North Macedonia — Visa & Flights Guide](https://easynusuk.com/articles/umrah-from-north-macedonia/)
+- [Umrah from Mexico — Visa & Flights Guide](https://easynusuk.com/articles/umrah-from-mexico/)
+- [Umrah from Serbia — Visa & Flights Guide](https://easynusuk.com/articles/umrah-from-serbia/)
+- [Umrah from Latvia — Visa & Flights Guide](https://easynusuk.com/articles/umrah-from-latvia/)
+- [Umrah from Lithuania — Visa & Flights Guide](https://easynusuk.com/articles/umrah-from-lithuania/)
+- [Umrah from Slovenia — Visa & Flights Guide](https://easynusuk.com/articles/umrah-from-slovenia/)
+- [Umrah from Estonia — Visa & Flights Guide](https://easynusuk.com/articles/umrah-from-estonia/)
+- [Umrah from Czech Republic — Visa & Flights Guide](https://easynusuk.com/articles/umrah-from-czech-republic/)
+- [Umrah from Slovakia — Visa & Flights Guide](https://easynusuk.com/articles/umrah-from-slovakia/)
+- [Umrah from Poland — Visa & Flights Guide](https://easynusuk.com/articles/umrah-from-poland/)
+- [Umrah from Hungary — Visa & Flights Guide](https://easynusuk.com/articles/umrah-from-hungary/)
+- [Umrah from Romania — Visa & Flights Guide](https://easynusuk.com/articles/umrah-from-romania/)
+- [Umrah from Bulgaria — Visa & Flights Guide](https://easynusuk.com/articles/umrah-from-bulgaria/)
+- [Umrah from Portugal — Visa & Flights Guide](https://easynusuk.com/articles/umrah-from-portugal/)
+- [Umrah from Croatia — Visa & Flights Guide](https://easynusuk.com/articles/umrah-from-croatia/)
+- [Umrah from Cyprus — Visa & Flights Guide](https://easynusuk.com/articles/umrah-from-cyprus/)
+- [Umrah from Greece — Visa & Flights Guide](https://easynusuk.com/articles/umrah-from-greece/)
+- [Umrah from Luxembourg — Visa & Flights Guide](https://easynusuk.com/articles/umrah-from-luxembourg/)
+- [Umrah from Malta — Visa & Flights Guide](https://easynusuk.com/articles/umrah-from-malta/)
+- [Umrah from Iceland — Visa & Flights Guide](https://easynusuk.com/articles/umrah-from-iceland/)
+- [Umrah from Ireland — Visa & Flights Guide](https://easynusuk.com/articles/umrah-from-ireland/)
+- [Umrah from Denmark — Visa & Flights Guide](https://easynusuk.com/articles/umrah-from-denmark/)
+- [Umrah from Finland — Visa & Flights Guide](https://easynusuk.com/articles/umrah-from-finland/)
+- [Umrah from Sweden — Visa & Flights Guide](https://easynusuk.com/articles/umrah-from-sweden/)
+- [Umrah from Norway — Visa & Flights Guide](https://easynusuk.com/articles/umrah-from-norway/)
+- [Umrah from Switzerland — Visa & Flights Guide](https://easynusuk.com/articles/umrah-from-switzerland/)
+- [Umrah from Austria — Visa & Flights Guide](https://easynusuk.com/articles/umrah-from-austria/)
+- [Umrah from Netherlands — Visa & Flights Guide](https://easynusuk.com/articles/umrah-from-netherlands/)
+- [Umrah from Belgium — Visa & Flights Guide](https://easynusuk.com/articles/umrah-from-belgium/)
+- [Umrah from Italy — Visa & Flights Guide](https://easynusuk.com/articles/umrah-from-italy/)
+- [Umrah from Spain — Visa & Flights Guide](https://easynusuk.com/articles/umrah-from-spain/)
+- [Umrah from United States — Visa & Flights Guide](https://easynusuk.com/articles/umrah-from-united-states/)
+- [Umrah from France — Visa & Flights Guide](https://easynusuk.com/articles/umrah-from-france/)
+- [Umrah from United Kingdom — Visa & Flights Guide](https://easynusuk.com/articles/umrah-from-united-kingdom/)
+- [Umrah from Germany — Visa & Flights Guide](https://easynusuk.com/articles/umrah-from-germany/)
+- [Umrah from New Zealand — Visa & Flights Guide](https://easynusuk.com/articles/umrah-from-new-zealand/)
+- [Umrah from Canada — Visa & Flights Guide](https://easynusuk.com/articles/umrah-from-canada/)
+- [Umrah from South Africa — Visa & Flights Guide](https://easynusuk.com/articles/umrah-from-south-africa/)
+- [Umrah from Australia — Visa & Flights Guide](https://easynusuk.com/articles/umrah-from-australia/)
+- [Umrah from Morocco — Visa & Flights Guide](https://easynusuk.com/articles/umrah-from-morocco/)
+- [Umrah from Malaysia — Visa & Flights Guide](https://easynusuk.com/articles/umrah-from-malaysia/)
+- [Umrah from Egypt — Visa & Flights Guide](https://easynusuk.com/articles/umrah-from-egypt/)
+- [Umrah from Turkey — Visa & Flights Guide](https://easynusuk.com/articles/umrah-from-turkey/)
+- [Umrah from Kenya — Visa & Flights Guide](https://easynusuk.com/articles/umrah-from-kenya/)
+- [Umrah from Indonesia — Visa & Flights Guide](https://easynusuk.com/articles/umrah-from-indonesia/)
+- [Umrah from Nigeria — Visa & Flights Guide](https://easynusuk.com/articles/umrah-from-nigeria/)
+- [Umrah in Ramadan 2027 — Dates, Costs & Tips](https://easynusuk.com/articles/umrah-ramadan-2027/)
+- [Umrah from Pakistan — Visa & Flights Guide](https://easynusuk.com/articles/umrah-from-pakistan/)
+- [Umrah from India — Visa & Flights Guide](https://easynusuk.com/articles/umrah-from-india/)
+- [Umrah from Bangladesh — Visa, Flights & Costs Guide](https://easynusuk.com/articles/umrah-from-bangladesh/)
+- [Umrah with Kids — Complete Family Guide](https://easynusuk.com/articles/umrah-with-kids/)
+- [Umrah for Elderly Parents — Tips & Facilities](https://easynusuk.com/articles/umrah-elderly-parents/)
+- [Umrah Cost from Pakistan 2026 — Full Breakdown](https://easynusuk.com/articles/umrah-cost-pakistan-2026/)
+- [Best Time to Perform Umrah — Weather, Crowds & Cost Guide](https://easynusuk.com/articles/best-time-umrah-2026/)
+- [Umrah for Women Travelling Alone — 2026 Rules & Practical Guide](https://easynusuk.com/articles/umrah-women-alone/)
+- [How Much Does Umrah Cost in 2026? — Complete Budget Breakdown](https://easynusuk.com/articles/umrah-cost-2026/)
+- [Umrah for Elderly & Disabled — Wheelchair, Facilities & Tips](https://easynusuk.com/articles/elderly-disabled-umrah/)
+- [Miqat — Where to Enter Ihram (All 5 Miqat Locations & Rules for Air Travellers)](https://easynusuk.com/articles/miqat/)
+- [Best Time to Perform Umrah — Months, Weather & Crowds Guide](https://easynusuk.com/articles/best-time-umrah/)
+- [Umrah from Pakistan — Complete Guide 2026](https://easynusuk.com/articles/umrah-pakistan/)
+- [Umrah in Ramadan — Virtues, Booking & Tips](https://easynusuk.com/articles/umrah-ramadan/)
+- [Tawaf Duas — What to Recite During Tawaf](https://easynusuk.com/articles/tawaf-duas-recite/)
+- [Ihram Rules — What to Wear & What to Avoid](https://easynusuk.com/articles/ihram-rules/)
+- [Umrah with Kids — Tips for Families Travelling with Children](https://easynusuk.com/articles/umrah-with-kids-tips/)
+- [Umrah for First-Timers — Step-by-Step Guide for Your First Umrah](https://easynusuk.com/articles/umrah-first-timers/)
+- [Women Travelling Alone for Umrah — Rules, Mahram, Visa & Safety Tips](https://easynusuk.com/articles/women-solo-umrah/)
+- [Umrah Packing List — What to Pack for Umrah (Complete Checklist)](https://easynusuk.com/articles/packing-list/)
+- [Umrah for Women — Complete Guide](https://easynusuk.com/articles/umrah-for-women-complete-guide/)
+- [Sa'i Step by Step: Walking Between Safa and Marwa](https://easynusuk.com/articles/sai-guide/)
+- [Tawaf Step by Step: How to Circle the Kaaba](https://easynusuk.com/articles/tawaf-guide/)
+- [What to Pack for Umrah — Complete Packing List](https://easynusuk.com/articles/what-to-pack-for-umrah-complete-packing-list/)
+- [Umrah in Four Rites: What the Official Nusuk Journey Teaches](https://easynusuk.com/articles/umrah-in-four-rites-what-the-official-nusuk-journey-teaches/)
+
+## Dua articles
+
+- [Dua for Entering the Home: Bismillahi Walajna, Arabic, Meaning and Source](https://easynusuk.com/articles/dua-entering-home-bismillahi-walajna/)
+- [Dua After Eating: Alhamdulillahilladhi At'amani, Arabic, Meaning and Sunnah Wordings](https://easynusuk.com/articles/dua-after-eating-alhamdulillahilladhi/)
+- [Dua Before Eating: Bismillah, Arabic, Meaning and What to Say If You Forget](https://easynusuk.com/articles/dua-before-eating-bismillah/)
+- [Dua for Anxiety and Grief: Allahumma Inni Audhu Bika Minal Hammi Wal Hazan](https://easynusuk.com/articles/dua-for-anxiety-grief-hammi-wal-hazan/)
+- [Dua for Travel (Safar Dua): Subhanalladhi Sakhkhara Lana, Arabic, Meaning and When to Say It](https://easynusuk.com/articles/dua-for-travel-safar-subhanalladhi-sakhkhara/)
+- [Dua When Leaving Home: Bismillahi Tawakkaltu Alallah, Meaning and Protection](https://easynusuk.com/articles/dua-when-leaving-home-bismillahi-tawakkaltu/)
+- [Dua for the Sick: Allahumma Rabban Nas, Arabic, Meaning and How to Say It](https://easynusuk.com/articles/dua-for-the-sick-allahumma-rabban-nas/)
+- [Dua for Debt and Rizq: Allahummakfini Bihalalika, Meaning and When to Say It](https://easynusuk.com/articles/dua-for-debt-rizq-allahummakfini/)
+- [Dua When Waking Up: Alhamdulillahilladhi Ahyana, Arabic, Meaning and Morning Sunnah](https://easynusuk.com/articles/dua-when-waking-up-alhamdulillahilladhi/)
+- [Dua for Parents: Rabbir Hamhuma Kama Rabbayani Sagheera, Meaning and When to Say It](https://easynusuk.com/articles/dua-for-parents-rabbir-hamhuma/)
+- [Dua for Entering and Leaving the Masjid: Arabic, Meaning and Manners](https://easynusuk.com/articles/dua-entering-leaving-masjid/)
+- [Dua Before Sleeping: Bismika Allahumma Amutu wa Ahya, Meaning and Night Routine](https://easynusuk.com/articles/dua-before-sleeping-bismika-allahumma/)
+- [Dhikr After Salah: Subhanallah, Alhamdulillah and Allahu Akbar 33 Times](https://easynusuk.com/articles/dhikr-after-salah-subhanallah-33-times/)
+- [Dua After Adhan: Allahumma Rabba Hadzihid Da'watit Tammah, Meaning and Reward](https://easynusuk.com/articles/dua-after-adhan-meaning/)
+- [Rabbana Atina Fid Dunya Hasanah: Meaning and When to Say It](https://easynusuk.com/articles/rabbana-atina-fid-dunya-hasanah-meaning/)
+
+## Azkar articles
+
+- [La Ilaha Illallah Wahdahu La Sharika Lah 100 Times: Reward and Meaning](https://easynusuk.com/articles/la-ilaha-illallah-wahdahu-100-times/)
+- [Astaghfirullah 100 Times a Day: What the Prophet (peace be upon him) Practised](https://easynusuk.com/articles/astaghfirullah-100-times-a-day/)
+- [Hasbunallah wa Ni'mal Wakeel: Meaning, Quran Verse and When to Say It](https://easynusuk.com/articles/hasbunallah-wa-nimal-wakeel-meaning/)
+- [Sayyidul Istighfar: The Master Supplication for Forgiveness, Morning and Evening](https://easynusuk.com/articles/sayyidul-istighfar-master-supplication-forgiveness/)
+- [La Hawla wa La Quwwata Illa Billah: A Treasure From the Treasures of Paradise](https://easynusuk.com/articles/la-hawla-wa-la-quwwata-illa-billah-treasure-paradise/)
+- [SubhanAllahi wa Bihamdihi 100 Times a Day: Sins Forgiven Like the Foam of the Sea](https://easynusuk.com/articles/subhanallahi-wa-bihamdihi-100-times/)
+- [Morning and Evening Adhkar: What to Say, How Many Times and When](https://easynusuk.com/articles/morning-evening-adhkar-what-to-say/)
+
+## Quran articles
+
+- [Surah Al-Fatiha: The Greatest Surah and the Seven Oft-Repeated Verses](https://easynusuk.com/articles/surah-al-fatiha-greatest-surah-seven-oft-repeated/)
+- [Last Two Verses of Surah Al-Baqarah at Night: What They Will Suffice Him Means](https://easynusuk.com/articles/last-two-verses-surah-al-baqarah-night/)
+- [Surah Al-Ikhlas: Why Four Verses Equal One Third of the Quran](https://easynusuk.com/articles/surah-al-ikhlas-one-third-quran/)
+- [Surah Al-Mulk Before Sleep: The Thirty Verses That Intercede for Their Reader](https://easynusuk.com/articles/surah-al-mulk-before-sleep-benefits/)
+- [Ayat al-Kursi: Its Meaning, Benefits and When to Recite It](https://easynusuk.com/articles/ayat-al-kursi-benefits-when-to-recite/)
+- [Surah Al-Kahf on Friday: The Light Between Two Fridays and the First Ten Verses](https://easynusuk.com/articles/surah-al-kahf-on-friday-benefits/)
+
+## Prayer articles
+
+- [Duha Prayer: How Many Rakahs, the Best Time and Its Rewards](https://easynusuk.com/articles/duha-prayer-how-many-rakahs/)
+- [The 12 Sunnah Rawatib Prayers: Rakas Before and After Each Fard](https://easynusuk.com/articles/sunnah-rawatib-prayers-12-rakahs/)
+- [Witr Prayer: How Many Rakahs, When to Pray It and the Dua al-Qunut](https://easynusuk.com/articles/witr-prayer-how-many-rakahs/)
+- [Salat al-Istikharah: How to Pray It, the Full Dua and What to Expect Afterwards](https://easynusuk.com/articles/salat-al-istikharah-how-to-pray/)
+- [Jumuah Friday Prayer in Makkah and Madinah: When to Arrive, Where to Sit and the Virtues of the Day](https://easynusuk.com/articles/jumuah-friday-prayer-makkah-madinah/)
+- [Tahajjud Night Prayer in Makkah and Madinah: Best Time, How Many Rakahs and How to Wake Up for It](https://easynusuk.com/articles/tahajjud-night-prayer-makkah-madinah/)
+- [Janazah Funeral Prayer in Makkah and Madinah: Its Reward, How to Join and What to Say](https://easynusuk.com/articles/janazah-funeral-prayer-makkah-madinah/)
+- [Qasr Prayer During Umrah: How to Shorten Prayers While Travelling](https://easynusuk.com/articles/qasr-prayer-umrah/)
+
+## Ramadan articles
+
+- [Taraweeh Prayer: How Many Rakahs, 8 or 20, and How It Is Prayed in Makkah and Madinah](https://easynusuk.com/articles/taraweeh-prayer-how-many-rakahs/)
+- [Laylat al-Qadr: When the Night of Decree Falls, the Dua to Say and How to Seek It in the Last Ten Nights](https://easynusuk.com/articles/laylat-al-qadr/)
+- [Six Fasts of Shawwal: The Reward of Fasting a Whole Year, When to Keep Them and the Qada Question](https://easynusuk.com/articles/six-fasts-of-shawwal/)
+- [I'tikaf in Ramadan at Masjid al-Haram and Masjid Nabawi: Registration, Rules and Practical Guide](https://easynusuk.com/articles/itikaf-ramadan/)
+
+## Fasting articles
+
+- [Fasting the White Days (Ayyam al-Beed): The 13th, 14th and 15th of Every Lunar Month and Their Reward](https://easynusuk.com/articles/fasting-white-days-ayyam-al-beed/)
+
+## Makkah and Madinah articles
+
+- [Reward of Prayer in Masjid al-Haram and Masjid an-Nabawi: 100,000 and 1,000 Prayers Explained](https://easynusuk.com/articles/reward-prayer-masjid-al-haram-nabawi/)
+
+## Muharram articles
+
+- [Fasting on the Day of Ashura: The 10th of Muharram, Its Reward and Why to Fast the 9th Too](https://easynusuk.com/articles/fasting-day-of-ashura/)
+
+## Hajj articles
+
+- [First Ten Days of Dhul Hijjah: The Best Days of the Year, What to Do in Them and the Fasts of the Nine Days](https://easynusuk.com/articles/first-ten-days-dhul-hijjah/)
+- [Fasting on the Day of Arafah: 9 Dhul Hijjah, the Two Years of Expiation and Why Pilgrims Do Not Fast](https://easynusuk.com/articles/fasting-day-of-arafah/)
+- [Tahallul in Hajj: First and Second Release from Ihram, What Becomes Permitted and When](https://easynusuk.com/articles/tahallul-hajj/)
+- [Leaving Mina on 12 Dhul Hijjah: The First Departure (Nafr), Its Conditions and the Sunset Deadline](https://easynusuk.com/articles/leaving-mina-12-dhul-hijjah/)
+- [Tawaf al-Qudum: The Arrival Tawaf of Hajj, Who Performs It and Who Does Not](https://easynusuk.com/articles/tawaf-al-qudum/)
+- [Yawm an-Nahr: 10 Dhul Hijjah, the Day of Sacrifice and the Four Rites of Hajj](https://easynusuk.com/articles/yawm-an-nahr/)
+- [Tawaf al-Ifadah: The Pillar Tawaf of Hajj, Its Timing on 10 Dhul Hijjah and How It Differs from Tawaf al-Qudum and al-Wada](https://easynusuk.com/articles/tawaf-ifadah/)
+- [Day of Tarwiyah: 8 Dhul Hijjah in Hajj, Entering Ihram in Makkah and the Night in Mina](https://easynusuk.com/articles/day-of-tarwiyah/)
+- [Wuquf at Arafat: The Day of Arafah in Hajj, Its Timing, and Why Missing It Invalidates Hajj](https://easynusuk.com/articles/wuquf-arafat/)
+- [Fidya, Kaffarah and Dam in Hajj and Umrah: What Each Penalty Means and When It Is Owed](https://easynusuk.com/articles/fidya-kaffarah-hajj/)
+- [Hady Sacrifice in Hajj: Who Must Offer It, and How It Differs from Udhiyah Qurbani](https://easynusuk.com/articles/hady-sacrifice-hajj/)
+- [Days of Tashreeq: 11, 12 and 13 Dhul Hijjah in Mina, What Pilgrims Do Each Day](https://easynusuk.com/articles/days-of-tashreeq/)
+- [Rami al-Jamarat: Stoning the Pillars in Mina, Which Days and How Many Pebbles](https://easynusuk.com/articles/rami-jamarat/)
+- [Types of Hajj: Tamattu, Qiran and Ifrad Explained](https://easynusuk.com/articles/types-of-hajj/)
+- [Mina Valley in Hajj: The Tent City, the Jamarat and the Days of Tashriq](https://easynusuk.com/articles/mina-valley-hajj/)
+- [Muzdalifah in Hajj: The Night Under the Open Sky Between Arafat and Mina](https://easynusuk.com/articles/muzdalifah-night-hajj/)
+- [Jabal al-Rahmah and the Plain of Arafat: The Heart of Hajj and the Best Dua](https://easynusuk.com/articles/jabal-al-rahmah-arafat/)
+- [Hajj 2027 — Dates, Registration & Complete Guide](https://easynusuk.com/articles/hajj-2027/)
+- [The Days of Hajj, 8–13 Zul-Hijjah — and the Reward of Hajj Mabroor](https://easynusuk.com/articles/the-days-of-hajj-8-13-zul-hijjah-and-the-reward-of-hajj-mabroor/)
+
+## Eid al-Adha articles
+
+- [Udhiyah (Qurbani) Explained: The Eid al-Adha Sacrifice, Its Time, Animals, Ages and Shares](https://easynusuk.com/articles/udhiyah-qurbani-guide/)
+
+## Makkah articles
+
+- [Jannat al-Mualla Cemetery Makkah: Who Is Buried There and How to Visit](https://easynusuk.com/articles/jannat-al-mualla-cemetery-makkah/)
+- [Madinah Day Trip from Makkah: What to See and How to Go](https://easynusuk.com/articles/madinah-day-trip-from-makkah/)
+- [Jeddah Day Trip from Makkah: What to See and How to Go](https://easynusuk.com/articles/jeddah-day-trip-from-makkah/)
+- [Taif Day Trip from Makkah: What to See and How to Go](https://easynusuk.com/articles/taif-day-trip-from-makkah/)
+- [Makkah Hotels Near Haram — Areas & Booking Tips](https://easynusuk.com/articles/makkah-hotels-near-haram-2026/)
+- [Makkah Ziyarat — Historic Places to Visit in Makkah](https://easynusuk.com/articles/makkah-ziyarat/)
+- [Jabal al-Noor & Cave Hira — Visiting Guide](https://easynusuk.com/articles/jabal-noor-cave-hira/)
+- [Makkah Shopping Guide: Dates, Souvenirs and Markets Near the Haram](https://easynusuk.com/articles/makkah-shopping-guide/)
+
+## Visa articles
+
+- [Umrah Visa Validity: 30 Days to Enter, 90 Days to Stay (2026-27 Rules)](https://easynusuk.com/articles/umrah-visa-validity-stay-duration/)
+- [Umrah Visa Photo Requirements: Size, Background and Rejections to Avoid](https://easynusuk.com/articles/umrah-visa-photo-requirements/)
+
+## Hajj and Umrah articles
+
+- [Hajj vs Umrah: The Difference in Ruling, Timing and Rites](https://easynusuk.com/articles/hajj-vs-umrah-difference/)
+
+## Transport articles
+
+- [Makkah to Madinah Bus Guide: Darb Al Watan Fares, Times and Booking](https://easynusuk.com/articles/makkah-madinah-bus-guide/)
+
+## Madinah articles
+
+- [What to Do in Madinah for 3 Days: A Simple Itinerary for Pilgrims](https://easynusuk.com/articles/madinah-3-day-itinerary/)
+- [Rawdah Permit: How to Book Your Visit to the Prophet's Mosque in Madinah](https://easynusuk.com/articles/rawdah-permit-madinah/)
+- [Madinah Airport to Masjid Nabawi: Taxi, Bus and Prices (2026)](https://easynusuk.com/articles/madinah-airport-to-haram/)
+- [Hotels Near Bab al-Salam Gate, Madinah: Best Stays by the Prophet's Mosque](https://easynusuk.com/articles/madinah-hotels-bab-al-salam/)
+- [Rawdah Permit for Women — Rules, Timings & How to Book](https://easynusuk.com/articles/rawdah-permit-women/)
+- [Madinah Hotels Near Masjid Nabawi — Where to Stay Near the Prophet's Mosque](https://easynusuk.com/articles/madinah-hotels-nabawi/)
+- [Madinah Ziyarat — Complete Guide](https://easynusuk.com/articles/madinah-ziyarat/)
+- [How to Get a Rawdah Permit — Step by Step](https://easynusuk.com/articles/rawdah-permit-2026/)
+- [Masjid al-Qiblatain — The Mosque of Two Qiblas](https://easynusuk.com/articles/masjid-qiblatain/)
+- [Mount Uhud & the Martyrs of Uhud — History, Virtues & Visiting Guide](https://easynusuk.com/articles/mount-uhud/)
+- [Jannatul Baqi — Visiting the Cemetery of Madinah](https://easynusuk.com/articles/jannatul-baqi/)
+- [Masjid Quba — Virtues, History & How to Visit](https://easynusuk.com/articles/masjid-quba/)
+- [Rawdah Permit — How to Book Your Rawdah Visit on Nusuk (Step by Step)](https://easynusuk.com/articles/rawdah-permit/)
+- [How to Get a Rawdah Permit on the Nusuk App: Step by Step (2026)](https://easynusuk.com/articles/how-to-get-a-rawdah-permit-on-the-nusuk-app-step-by-step-2026/)
+- [The Rawdah: A Garden from the Gardens of Paradise](https://easynusuk.com/articles/the-rawdah-a-garden-from-the-gardens-of-paradise/)
+- [Masjid Quba: Two Rakat with the Reward of an Umrah](https://easynusuk.com/articles/masjid-quba-two-rakat-with-the-reward-of-an-umrah/)
+
+## Umrah Visa articles
+
+- [Umrah Visa Processing Time: How Long Does an Umrah Visa Take?](https://easynusuk.com/articles/umrah-visa-processing-time/)
+- [Umrah Travel Insurance: What the Visa Covers and What It Does Not](https://easynusuk.com/articles/umrah-travel-insurance/)
+- [Umrah on a Layover: The 96-Hour Saudi Transit Visa Explained](https://easynusuk.com/articles/umrah-visa-transit-layover/)
+- [Umrah Visa Rejected? Common Reasons & How to Reapply](https://easynusuk.com/articles/umrah-visa-rejected/)
+- [Umrah Visa for UK & US Citizens — eVisa Steps](https://easynusuk.com/articles/umrah-visa-uk-us/)
+- [Umrah Visa Fees 2026 — Cost, Types & How to Apply](https://easynusuk.com/articles/visa-fees/)
+- [Umrah Visa 2026: Types, Requirements and How to Apply](https://easynusuk.com/articles/umrah-visa/)
+
+## Nusuk articles
+
+- [Nusuk Card: What It Is, How to Get It, and Do Umrah Pilgrims Need One?](https://easynusuk.com/articles/nusuk-card/)
+
+## Umrah Visa \u00b7 Biometrics articles
+
+- [Umrah Visa Biometric Appointment in Pakistan: Tasheer Centres, Documents and Fees](https://easynusuk.com/articles/umrah-visa-biometric-pakistan/)
+
+## Umrah Visa \u00b7 Tourist Visa articles
+
+- [Can You Do Umrah on a Tourist Visa? Rules, Limits and How It Works](https://easynusuk.com/articles/umrah-tourist-visa/)
+
+## Zamzam articles
+
+- [Taking Zamzam Water Home: Flight Rules, the 5-Litre Allowance and Airport Collection](https://easynusuk.com/articles/zamzam-flight-rules/)
+- [Zamzam Water — Virtues, History & How to Drink It](https://easynusuk.com/articles/zamzam-virtues-history/)
+- [Zamzam: The Blessed Water — Its Story and Its Virtue](https://easynusuk.com/articles/zamzam-the-blessed-water-its-story-and-its-virtue/)
+
+## Travel articles
+
+- [Staying Connected on Umrah: SIM Cards, Data and WiFi in Makkah and Madinah](https://easynusuk.com/articles/umrah-sim-card-wifi/)
+- [Makkah to Madinah Taxi Prices 2026: Fares by Car, Booking Tips](https://easynusuk.com/articles/makkah-madinah-taxi-prices/)
+- [Jeddah Airport to Makkah — Taxi, Train & Bus Prices (2026)](https://easynusuk.com/articles/jeddah-makkah-taxi-prices/)
+- [Makkah to Madinah — Train, Bus & Taxi Guide](https://easynusuk.com/articles/makkah-madinah-transport/)
+- [Jeddah Airport to Makkah — Taxi, Bus & Train Guide (2026 Costs)](https://easynusuk.com/articles/jeddah-airport-makkah/)
+- [Haramain High-Speed Train — Makkah to Madinah Guide](https://easynusuk.com/articles/haramain-train/)
+
+## Hajj 2027 articles
+
+- [Hajj 2027 Packing List for First-Timers: What to Pack for Mina, Arafat and Muzdalifah](https://easynusuk.com/articles/hajj-2027-packing-list/)
+
+## Nusuk App articles
+
+- [How to Book Your Umrah Permit in the Nusuk App: Step by Step (2026)](https://easynusuk.com/articles/nusuk-umrah-permit-steps/)
+- [Nusuk Free Umrah Competition — How Codes and Keys Worked (Season Ended 20 Dec 2026)](https://easynusuk.com/articles/nusuk-competition-codes/)
+- [Nusuk OTP Not Received? How to Fix It (2026)](https://easynusuk.com/articles/nusuk-otp-not-received/)
+- [Nusuk App Not Working? Common Problems & Fixes](https://easynusuk.com/articles/nusuk-app-not-working/)
+- [Nusuk App Complete Guide — Download, Setup, Visa, Rawdah Permit & More](https://easynusuk.com/articles/nusuk-app-guide/)
+- [Nusuk App Guide — How to Use the Nusuk App (Umrah & Rawdah Permits, Competition Codes)](https://easynusuk.com/articles/nusuk-app-how-to/)
+- [How Competition Codes and Keys Worked in the Nusuk App — Season Ended 20 Dec 2026](https://easynusuk.com/articles/how-competition-codes-and-keys-worked-in-the-nusuk-app-season-ended-20-dec-2026/)
+
+## Madinah - Rawdah Instant Access articles
+
+- [Rawdah Instant Access and Waitlist - No Slot? Try This](https://easynusuk.com/articles/rawdah-instant-access/)
+
+## Hajj - Hajj 2027 Registration articles
+
+- [Hajj 2027 Registration - Dates, Stages and What to Prepare](https://easynusuk.com/articles/hajj-2027-registration/)
+
+## Duas articles
+
+- [Umrah Duas — Complete Collection for the Journey](https://easynusuk.com/articles/umrah-duas/)
+- [Umrah Dua Book — Essential Duas for the Whole Journey](https://easynusuk.com/articles/umrah-dua-book/)
+
+## Umrah Guide articles
+
+- [What to Do After Umrah — Keeping the Spirit Alive at Home](https://easynusuk.com/articles/after-umrah/)
+
+## Kaaba articles
+
+- [The Hateem (Hijr Ismail) — Part of the Kaaba: History, Virtues & How to Pray There](https://easynusuk.com/articles/hateem-hijr-ismail/)
+
+## Ihram articles
+
+- [Ihram Explained: What Becomes Forbidden, and Why](https://easynusuk.com/articles/ihram-explained-what-becomes-forbidden-and-why/)
+
+## Umrah Visa - 2026 Rules articles
+
+- [Umrah Visa 2026 Transport Rule - What Changed in January](https://easynusuk.com/articles/umrah-visa-transport-rule/)
+
+## Umrah Visa - Status Check articles
+
+- [How to Check Your Umrah Visa Status Online](https://easynusuk.com/articles/umrah-visa-status-check/)
+
+## First-Timers articles
+
+- [Common Umrah Mistakes First-Timers Make (and How to Avoid Them)](https://easynusuk.com/articles/umrah-mistakes-to-avoid/)

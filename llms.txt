@@ -1,6 +1,6 @@
 # EasyNusuk
 
-> Free Hajj and Umrah guides, duas and azkar, Namaz times, Qibla finder, and 339 articles for pilgrims, in simple English. EasyNusuk is an independent community website, not affiliated with the official Nusuk app or the Saudi Ministry of Hajj and Umrah. Community Nusuk key codes from the season that ended 20 December 2026 are kept for reference only.
+> Free Hajj and Umrah guides, duas and azkar, Namaz times, Qibla finder, and 343 articles for pilgrims, in simple English. EasyNusuk is an independent community website, not affiliated with the official Nusuk app or the Saudi Ministry of Hajj and Umrah. Community Nusuk key codes from the season that ended 20 December 2026 are kept for reference only.
 
 ## Main pages
 
@@ -11,6 +11,8 @@
 
 ## Umrah articles
 
+- [Umrah Cost from Sydney: 2027 Packages, Flights and Total Budget in AUD](https://easynusuk.com/articles/umrah-cost-from-sydney/)
+- [Umrah Cost from Toronto: 2027 Packages, Flights and Total Budget in CAD](https://easynusuk.com/articles/umrah-cost-from-toronto/)
 - [Umrah Cost from London: 2027 Packages, Flights and Total Budget in GBP](https://easynusuk.com/articles/umrah-cost-from-london/)
 - [Umrah Cost from New York: 2027 Packages, Flights and Total Budget in USD](https://easynusuk.com/articles/umrah-cost-from-new-york/)
 - [Talbiyah: Labbayk Allahumma Labbayk, the Full Words, Meaning and When to Stop](https://easynusuk.com/articles/talbiyah/)
@@ -225,6 +227,8 @@
 
 ## Dua articles
 
+- [Dua for Rain: Allahumma Sayyiban Nafi'an, Arabic, Meaning and Source](https://easynusuk.com/articles/dua-for-rain-sayyiban-nafian/)
+- [Dua Before Entering the Toilet: Allahumma Inni Audhu Bika Minal Khubuthi, Arabic and Meaning](https://easynusuk.com/articles/dua-entering-toilet-minal-khubuthi/)
 - [Dua for Entering the Home: Bismillahi Walajna, Arabic, Meaning and Source](https://easynusuk.com/articles/dua-entering-home-bismillahi-walajna/)
 - [Dua After Eating: Alhamdulillahilladhi At'amani, Arabic, Meaning and Sunnah Wordings](https://easynusuk.com/articles/dua-after-eating-alhamdulillahilladhi/)
 - [Dua Before Eating: Bismillah, Arabic, Meaning and What to Say If You Forget](https://easynusuk.com/articles/dua-before-eating-bismillah/)

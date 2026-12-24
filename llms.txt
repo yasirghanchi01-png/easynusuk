@@ -1,6 +1,6 @@
 # EasyNusuk
 
-> Free Hajj and Umrah guides, duas and azkar, Namaz times, Qibla finder, and 343 articles for pilgrims, in simple English. EasyNusuk is an independent community website, not affiliated with the official Nusuk app or the Saudi Ministry of Hajj and Umrah. Community Nusuk key codes from the season that ended 20 December 2026 are kept for reference only.
+> Free Hajj and Umrah guides, duas and azkar, Namaz times, Qibla finder, and 347 articles for pilgrims, in simple English. EasyNusuk is an independent community website, not affiliated with the official Nusuk app or the Saudi Ministry of Hajj and Umrah. Community Nusuk key codes from the season that ended 20 December 2026 are kept for reference only.
 
 ## Main pages
 
@@ -11,6 +11,8 @@
 
 ## Umrah articles
 
+- [Umrah Cost from Houston: 2027 Packages, Flights and Total Budget in USD](https://easynusuk.com/articles/umrah-cost-from-houston/)
+- [Umrah Cost from Chicago: 2027 Packages, Flights and Total Budget in USD](https://easynusuk.com/articles/umrah-cost-from-chicago/)
 - [Umrah Cost from Sydney: 2027 Packages, Flights and Total Budget in AUD](https://easynusuk.com/articles/umrah-cost-from-sydney/)
 - [Umrah Cost from Toronto: 2027 Packages, Flights and Total Budget in CAD](https://easynusuk.com/articles/umrah-cost-from-toronto/)
 - [Umrah Cost from London: 2027 Packages, Flights and Total Budget in GBP](https://easynusuk.com/articles/umrah-cost-from-london/)
@@ -225,6 +227,13 @@
 - [What to Pack for Umrah — Complete Packing List](https://easynusuk.com/articles/what-to-pack-for-umrah-complete-packing-list/)
 - [Umrah in Four Rites: What the Official Nusuk Journey Teaches](https://easynusuk.com/articles/umrah-in-four-rites-what-the-official-nusuk-journey-teaches/)
 
+## Duas articles
+
+- [What to Say When Yawning in Islam: Cover Your Mouth, Hadith and Meaning](https://easynusuk.com/articles/dua-when-yawning-cover-mouth/)
+- [Dua When Sneezing: Alhamdulillah, Yarhamukallah and the Reply, Arabic and Meaning](https://easynusuk.com/articles/dua-when-sneezing-yarhamukallah/)
+- [Umrah Duas — Complete Collection for the Journey](https://easynusuk.com/articles/umrah-duas/)
+- [Umrah Dua Book — Essential Duas for the Whole Journey](https://easynusuk.com/articles/umrah-dua-book/)
+
 ## Dua articles
 
 - [Dua for Rain: Allahumma Sayyiban Nafi'an, Arabic, Meaning and Source](https://easynusuk.com/articles/dua-for-rain-sayyiban-nafian/)
@@ -421,11 +430,6 @@
 ## Hajj - Hajj 2027 Registration articles
 
 - [Hajj 2027 Registration - Dates, Stages and What to Prepare](https://easynusuk.com/articles/hajj-2027-registration/)
-
-## Duas articles
-
-- [Umrah Duas — Complete Collection for the Journey](https://easynusuk.com/articles/umrah-duas/)
-- [Umrah Dua Book — Essential Duas for the Whole Journey](https://easynusuk.com/articles/umrah-dua-book/)
 
 ## Umrah Guide articles
 

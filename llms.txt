@@ -1,6 +1,6 @@
 # EasyNusuk
 
-> Free Hajj and Umrah guides, duas and azkar, Namaz times, Qibla finder, and 355 articles for pilgrims, in simple English. EasyNusuk is an independent community website, not affiliated with the official Nusuk app or the Saudi Ministry of Hajj and Umrah. Community Nusuk key codes from the season that ended 20 December 2026 are kept for reference only.
+> Free Hajj and Umrah guides, duas and azkar, Namaz times, Qibla finder, and 359 articles for pilgrims, in simple English. EasyNusuk is an independent community website, not affiliated with the official Nusuk app or the Saudi Ministry of Hajj and Umrah. Community Nusuk key codes from the season that ended 20 December 2026 are kept for reference only.
 
 ## Main pages
 
@@ -11,6 +11,8 @@
 
 ## Umrah articles
 
+- [Umrah Cost from San Francisco: 2027 Packages, Flights and Total Budget in USD](https://easynusuk.com/articles/umrah-cost-from-san-francisco/)
+- [Umrah Cost from Atlanta: 2027 Packages, Flights and Total Budget in USD](https://easynusuk.com/articles/umrah-cost-from-atlanta/)
 - [Umrah Cost from Dallas: 2027 Packages, Flights and Total Budget in USD](https://easynusuk.com/articles/umrah-cost-from-dallas/)
 - [Umrah Cost from Birmingham: 2027 Packages, Flights and Total Budget in GBP](https://easynusuk.com/articles/umrah-cost-from-birmingham/)
 - [Umrah Cost from Manchester: 2027 Packages, Flights and Total Budget in GBP](https://easynusuk.com/articles/umrah-cost-from-manchester/)
@@ -233,6 +235,8 @@
 
 ## Duas articles
 
+- [Dua When Wearing New Clothes: Arabic, Meaning and Source](https://easynusuk.com/articles/dua-wearing-new-clothes/)
+- [Dua When Seeing the New Moon (Hilal): Arabic, Meaning and Source](https://easynusuk.com/articles/dua-seeing-new-moon-hilal/)
 - [Dua in Sujood: Subhana Rabbiyal A'la, Meaning and Why Sujood Is the Closest to Allah](https://easynusuk.com/articles/dua-in-sujood-subhana-rabbiyal-ala/)
 - [Dua After Wudu: Ashhadu an la ilaha illallah, Arabic and Meaning](https://easynusuk.com/articles/dua-after-wudu-ashhadu/)
 - [What to Say When Yawning in Islam: Cover Your Mouth, Hadith and Meaning](https://easynusuk.com/articles/dua-when-yawning-cover-mouth/)

@@ -1,6 +1,6 @@
 # EasyNusuk
 
-> Free Hajj and Umrah guides, duas and azkar, Namaz times, Qibla finder, and 359 articles for pilgrims, in simple English. EasyNusuk is an independent community website, not affiliated with the official Nusuk app or the Saudi Ministry of Hajj and Umrah. Community Nusuk key codes from the season that ended 20 December 2026 are kept for reference only.
+> Free Hajj and Umrah guides, duas and azkar, Namaz times, Qibla finder, and 363 articles for pilgrims, in simple English. EasyNusuk is an independent community website, not affiliated with the official Nusuk app or the Saudi Ministry of Hajj and Umrah. Community Nusuk key codes from the season that ended 20 December 2026 are kept for reference only.
 
 ## Main pages
 
@@ -11,6 +11,8 @@
 
 ## Umrah articles
 
+- [Umrah Cost from Vancouver: 2027 Packages, Flights and Total Budget in CAD](https://easynusuk.com/articles/umrah-cost-from-vancouver/)
+- [Umrah Cost from Washington DC: 2027 Packages, Flights and Total Budget in USD](https://easynusuk.com/articles/umrah-cost-from-washington-dc/)
 - [Umrah Cost from San Francisco: 2027 Packages, Flights and Total Budget in USD](https://easynusuk.com/articles/umrah-cost-from-san-francisco/)
 - [Umrah Cost from Atlanta: 2027 Packages, Flights and Total Budget in USD](https://easynusuk.com/articles/umrah-cost-from-atlanta/)
 - [Umrah Cost from Dallas: 2027 Packages, Flights and Total Budget in USD](https://easynusuk.com/articles/umrah-cost-from-dallas/)
@@ -233,19 +235,9 @@
 - [What to Pack for Umrah — Complete Packing List](https://easynusuk.com/articles/what-to-pack-for-umrah-complete-packing-list/)
 - [Umrah in Four Rites: What the Official Nusuk Journey Teaches](https://easynusuk.com/articles/umrah-in-four-rites-what-the-official-nusuk-journey-teaches/)
 
-## Duas articles
-
-- [Dua When Wearing New Clothes: Arabic, Meaning and Source](https://easynusuk.com/articles/dua-wearing-new-clothes/)
-- [Dua When Seeing the New Moon (Hilal): Arabic, Meaning and Source](https://easynusuk.com/articles/dua-seeing-new-moon-hilal/)
-- [Dua in Sujood: Subhana Rabbiyal A'la, Meaning and Why Sujood Is the Closest to Allah](https://easynusuk.com/articles/dua-in-sujood-subhana-rabbiyal-ala/)
-- [Dua After Wudu: Ashhadu an la ilaha illallah, Arabic and Meaning](https://easynusuk.com/articles/dua-after-wudu-ashhadu/)
-- [What to Say When Yawning in Islam: Cover Your Mouth, Hadith and Meaning](https://easynusuk.com/articles/dua-when-yawning-cover-mouth/)
-- [Dua When Sneezing: Alhamdulillah, Yarhamukallah and the Reply, Arabic and Meaning](https://easynusuk.com/articles/dua-when-sneezing-yarhamukallah/)
-- [Umrah Duas — Complete Collection for the Journey](https://easynusuk.com/articles/umrah-duas/)
-- [Umrah Dua Book — Essential Duas for the Whole Journey](https://easynusuk.com/articles/umrah-dua-book/)
-
 ## Dua articles
 
+- [Dua for Success in Exams: Arabic, Meaning and Authentic Sources](https://easynusuk.com/articles/dua-for-success-in-exams/)
 - [Dua When Leaving the Toilet: Ghufranaka, Arabic, Meaning and Source](https://easynusuk.com/articles/dua-leaving-toilet-ghufranaka/)
 - [Dua for Breaking the Fast: Dhahaba al-Zama, Arabic, Meaning and When to Say It](https://easynusuk.com/articles/dua-for-breaking-fast-iftar/)
 - [Dua for Rain: Allahumma Sayyiban Nafi'an, Arabic, Meaning and Source](https://easynusuk.com/articles/dua-for-rain-sayyiban-nafian/)
@@ -265,6 +257,18 @@
 - [Dhikr After Salah: Subhanallah, Alhamdulillah and Allahu Akbar 33 Times](https://easynusuk.com/articles/dhikr-after-salah-subhanallah-33-times/)
 - [Dua After Adhan: Allahumma Rabba Hadzihid Da'watit Tammah, Meaning and Reward](https://easynusuk.com/articles/dua-after-adhan-meaning/)
 - [Rabbana Atina Fid Dunya Hasanah: Meaning and When to Say It](https://easynusuk.com/articles/rabbana-atina-fid-dunya-hasanah-meaning/)
+
+## Duas articles
+
+- [Dua When Looking in the Mirror: Arabic, Meaning and Source](https://easynusuk.com/articles/dua-looking-in-mirror/)
+- [Dua When Wearing New Clothes: Arabic, Meaning and Source](https://easynusuk.com/articles/dua-wearing-new-clothes/)
+- [Dua When Seeing the New Moon (Hilal): Arabic, Meaning and Source](https://easynusuk.com/articles/dua-seeing-new-moon-hilal/)
+- [Dua in Sujood: Subhana Rabbiyal A'la, Meaning and Why Sujood Is the Closest to Allah](https://easynusuk.com/articles/dua-in-sujood-subhana-rabbiyal-ala/)
+- [Dua After Wudu: Ashhadu an la ilaha illallah, Arabic and Meaning](https://easynusuk.com/articles/dua-after-wudu-ashhadu/)
+- [What to Say When Yawning in Islam: Cover Your Mouth, Hadith and Meaning](https://easynusuk.com/articles/dua-when-yawning-cover-mouth/)
+- [Dua When Sneezing: Alhamdulillah, Yarhamukallah and the Reply, Arabic and Meaning](https://easynusuk.com/articles/dua-when-sneezing-yarhamukallah/)
+- [Umrah Duas — Complete Collection for the Journey](https://easynusuk.com/articles/umrah-duas/)
+- [Umrah Dua Book — Essential Duas for the Whole Journey](https://easynusuk.com/articles/umrah-dua-book/)
 
 ## Azkar articles
 

@@ -1,6 +1,6 @@
 # EasyNusuk
 
-> Free Hajj and Umrah guides, duas and azkar, Namaz times, Qibla finder, and 379 articles for pilgrims, in simple English. EasyNusuk is an independent community website, not affiliated with the official Nusuk app or the Saudi Ministry of Hajj and Umrah. Community Nusuk key codes from the season that ended 20 December 2026 are kept for reference only.
+> Free Hajj and Umrah guides, duas and azkar, Namaz times, Qibla finder, and 383 articles for pilgrims, in simple English. EasyNusuk is an independent community website, not affiliated with the official Nusuk app or the Saudi Ministry of Hajj and Umrah. Community Nusuk key codes from the season that ended 20 December 2026 are kept for reference only.
 
 ## Main pages
 
@@ -11,6 +11,8 @@
 
 ## Umrah articles
 
+- [Umrah Cost from Miami: 2027 Packages, Flights and Total Budget in USD](https://easynusuk.com/articles/umrah-cost-from-miami/)
+- [Umrah Cost from Boston: 2027 Packages, Flights and Total Budget in USD](https://easynusuk.com/articles/umrah-cost-from-boston/)
 - [Umrah Cost from Seattle: 2027 Packages, Flights and Total Budget in USD](https://easynusuk.com/articles/umrah-cost-from-seattle/)
 - [Umrah Cost from Auckland: 2027 Packages, Flights and Total Budget in NZD](https://easynusuk.com/articles/umrah-cost-from-auckland/)
 - [Umrah Cost from Edinburgh: 2027 Packages, Flights and Total Budget in GBP](https://easynusuk.com/articles/umrah-cost-from-edinburgh/)
@@ -243,28 +245,9 @@
 - [What to Pack for Umrah — Complete Packing List](https://easynusuk.com/articles/what-to-pack-for-umrah-complete-packing-list/)
 - [Umrah in Four Rites: What the Official Nusuk Journey Teaches](https://easynusuk.com/articles/umrah-in-four-rites-what-the-official-nusuk-journey-teaches/)
 
-## Duas articles
-
-- [Dua for Children: Rabbana Hab Lana Min Azwajina, Arabic, Meaning and Quran Sources](https://easynusuk.com/articles/dua-for-children-rabbana-hab-lana/)
-- [Dua for Patience: Rabbana Afrigh Alayna Sabran, Arabic, Meaning and Quran Sources](https://easynusuk.com/articles/dua-for-patience-rabbana-afrigh/)
-- [Dua for Guidance: Allahumma Ihdini wa Saddidni, Arabic, Meaning and Authentic Sources](https://easynusuk.com/articles/dua-for-guidance-ihdini-wa-saddidni/)
-- [Dua for Knowledge: Rabbi Zidni Ilma, Arabic, Meaning and Authentic Sources](https://easynusuk.com/articles/dua-for-knowledge-rabbi-zidni-ilma/)
-- [Dua When Entering the Market: Arabic, Meaning and Authentic Sources](https://easynusuk.com/articles/dua-entering-the-market/)
-- [Dua for Anger: Arabic, Meaning and Authentic Sources](https://easynusuk.com/articles/dua-for-anger/)
-- [Dua When Hearing Thunder: Arabic, Meaning and Authentic Sources](https://easynusuk.com/articles/dua-when-hearing-thunder/)
-- [Dua for Protection from the Evil Eye: Arabic, Meaning and Authentic Sources](https://easynusuk.com/articles/dua-for-protection-from-evil-eye/)
-- [Dua When Looking in the Mirror: Arabic, Meaning and Source](https://easynusuk.com/articles/dua-looking-in-mirror/)
-- [Dua When Wearing New Clothes: Arabic, Meaning and Source](https://easynusuk.com/articles/dua-wearing-new-clothes/)
-- [Dua When Seeing the New Moon (Hilal): Arabic, Meaning and Source](https://easynusuk.com/articles/dua-seeing-new-moon-hilal/)
-- [Dua in Sujood: Subhana Rabbiyal A'la, Meaning and Why Sujood Is the Closest to Allah](https://easynusuk.com/articles/dua-in-sujood-subhana-rabbiyal-ala/)
-- [Dua After Wudu: Ashhadu an la ilaha illallah, Arabic and Meaning](https://easynusuk.com/articles/dua-after-wudu-ashhadu/)
-- [What to Say When Yawning in Islam: Cover Your Mouth, Hadith and Meaning](https://easynusuk.com/articles/dua-when-yawning-cover-mouth/)
-- [Dua When Sneezing: Alhamdulillah, Yarhamukallah and the Reply, Arabic and Meaning](https://easynusuk.com/articles/dua-when-sneezing-yarhamukallah/)
-- [Umrah Duas — Complete Collection for the Journey](https://easynusuk.com/articles/umrah-duas/)
-- [Umrah Dua Book — Essential Duas for the Whole Journey](https://easynusuk.com/articles/umrah-dua-book/)
-
 ## Dua articles
 
+- [Dua al-Qunut: Allahummahdini Fiman Hadayt, Arabic, Meaning and Hadith Sources](https://easynusuk.com/articles/dua-al-qunut-allahummahdini/)
 - [Dua for Success in Exams: Arabic, Meaning and Authentic Sources](https://easynusuk.com/articles/dua-for-success-in-exams/)
 - [Dua When Leaving the Toilet: Ghufranaka, Arabic, Meaning and Source](https://easynusuk.com/articles/dua-leaving-toilet-ghufranaka/)
 - [Dua for Breaking the Fast: Dhahaba al-Zama, Arabic, Meaning and When to Say It](https://easynusuk.com/articles/dua-for-breaking-fast-iftar/)
@@ -285,6 +268,27 @@
 - [Dhikr After Salah: Subhanallah, Alhamdulillah and Allahu Akbar 33 Times](https://easynusuk.com/articles/dhikr-after-salah-subhanallah-33-times/)
 - [Dua After Adhan: Allahumma Rabba Hadzihid Da'watit Tammah, Meaning and Reward](https://easynusuk.com/articles/dua-after-adhan-meaning/)
 - [Rabbana Atina Fid Dunya Hasanah: Meaning and When to Say It](https://easynusuk.com/articles/rabbana-atina-fid-dunya-hasanah-meaning/)
+
+## Duas articles
+
+- [Dua of Yunus: La Ilaha Illa Anta Subhanaka, Arabic, Meaning and Quran Sources](https://easynusuk.com/articles/dua-of-yunus-la-ilaha-illa-anta/)
+- [Dua for Children: Rabbana Hab Lana Min Azwajina, Arabic, Meaning and Quran Sources](https://easynusuk.com/articles/dua-for-children-rabbana-hab-lana/)
+- [Dua for Patience: Rabbana Afrigh Alayna Sabran, Arabic, Meaning and Quran Sources](https://easynusuk.com/articles/dua-for-patience-rabbana-afrigh/)
+- [Dua for Guidance: Allahumma Ihdini wa Saddidni, Arabic, Meaning and Authentic Sources](https://easynusuk.com/articles/dua-for-guidance-ihdini-wa-saddidni/)
+- [Dua for Knowledge: Rabbi Zidni Ilma, Arabic, Meaning and Authentic Sources](https://easynusuk.com/articles/dua-for-knowledge-rabbi-zidni-ilma/)
+- [Dua When Entering the Market: Arabic, Meaning and Authentic Sources](https://easynusuk.com/articles/dua-entering-the-market/)
+- [Dua for Anger: Arabic, Meaning and Authentic Sources](https://easynusuk.com/articles/dua-for-anger/)
+- [Dua When Hearing Thunder: Arabic, Meaning and Authentic Sources](https://easynusuk.com/articles/dua-when-hearing-thunder/)
+- [Dua for Protection from the Evil Eye: Arabic, Meaning and Authentic Sources](https://easynusuk.com/articles/dua-for-protection-from-evil-eye/)
+- [Dua When Looking in the Mirror: Arabic, Meaning and Source](https://easynusuk.com/articles/dua-looking-in-mirror/)
+- [Dua When Wearing New Clothes: Arabic, Meaning and Source](https://easynusuk.com/articles/dua-wearing-new-clothes/)
+- [Dua When Seeing the New Moon (Hilal): Arabic, Meaning and Source](https://easynusuk.com/articles/dua-seeing-new-moon-hilal/)
+- [Dua in Sujood: Subhana Rabbiyal A'la, Meaning and Why Sujood Is the Closest to Allah](https://easynusuk.com/articles/dua-in-sujood-subhana-rabbiyal-ala/)
+- [Dua After Wudu: Ashhadu an la ilaha illallah, Arabic and Meaning](https://easynusuk.com/articles/dua-after-wudu-ashhadu/)
+- [What to Say When Yawning in Islam: Cover Your Mouth, Hadith and Meaning](https://easynusuk.com/articles/dua-when-yawning-cover-mouth/)
+- [Dua When Sneezing: Alhamdulillah, Yarhamukallah and the Reply, Arabic and Meaning](https://easynusuk.com/articles/dua-when-sneezing-yarhamukallah/)
+- [Umrah Duas — Complete Collection for the Journey](https://easynusuk.com/articles/umrah-duas/)
+- [Umrah Dua Book — Essential Duas for the Whole Journey](https://easynusuk.com/articles/umrah-dua-book/)
 
 ## Azkar articles
 

@@ -1,6 +1,6 @@
 # EasyNusuk
 
-> Free Hajj and Umrah guides, duas and azkar, Namaz times, Qibla finder, and 375 articles for pilgrims, in simple English. EasyNusuk is an independent community website, not affiliated with the official Nusuk app or the Saudi Ministry of Hajj and Umrah. Community Nusuk key codes from the season that ended 20 December 2026 are kept for reference only.
+> Free Hajj and Umrah guides, duas and azkar, Namaz times, Qibla finder, and 379 articles for pilgrims, in simple English. EasyNusuk is an independent community website, not affiliated with the official Nusuk app or the Saudi Ministry of Hajj and Umrah. Community Nusuk key codes from the season that ended 20 December 2026 are kept for reference only.
 
 ## Main pages
 
@@ -11,6 +11,8 @@
 
 ## Umrah articles
 
+- [Umrah Cost from Seattle: 2027 Packages, Flights and Total Budget in USD](https://easynusuk.com/articles/umrah-cost-from-seattle/)
+- [Umrah Cost from Auckland: 2027 Packages, Flights and Total Budget in NZD](https://easynusuk.com/articles/umrah-cost-from-auckland/)
 - [Umrah Cost from Edinburgh: 2027 Packages, Flights and Total Budget in GBP](https://easynusuk.com/articles/umrah-cost-from-edinburgh/)
 - [Umrah Cost from Glasgow: 2027 Packages, Flights and Total Budget in GBP](https://easynusuk.com/articles/umrah-cost-from-glasgow/)
 - [Umrah Cost from Adelaide: 2027 Packages, Flights and Total Budget in AUD](https://easynusuk.com/articles/umrah-cost-from-adelaide/)
@@ -243,6 +245,8 @@
 
 ## Duas articles
 
+- [Dua for Children: Rabbana Hab Lana Min Azwajina, Arabic, Meaning and Quran Sources](https://easynusuk.com/articles/dua-for-children-rabbana-hab-lana/)
+- [Dua for Patience: Rabbana Afrigh Alayna Sabran, Arabic, Meaning and Quran Sources](https://easynusuk.com/articles/dua-for-patience-rabbana-afrigh/)
 - [Dua for Guidance: Allahumma Ihdini wa Saddidni, Arabic, Meaning and Authentic Sources](https://easynusuk.com/articles/dua-for-guidance-ihdini-wa-saddidni/)
 - [Dua for Knowledge: Rabbi Zidni Ilma, Arabic, Meaning and Authentic Sources](https://easynusuk.com/articles/dua-for-knowledge-rabbi-zidni-ilma/)
 - [Dua When Entering the Market: Arabic, Meaning and Authentic Sources](https://easynusuk.com/articles/dua-entering-the-market/)

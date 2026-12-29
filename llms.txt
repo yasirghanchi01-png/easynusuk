@@ -1,6 +1,6 @@
 # EasyNusuk
 
-> Free Hajj and Umrah guides, duas and azkar, Namaz times, Qibla finder, and 383 articles for pilgrims, in simple English. EasyNusuk is an independent community website, not affiliated with the official Nusuk app or the Saudi Ministry of Hajj and Umrah. Community Nusuk key codes from the season that ended 20 December 2026 are kept for reference only.
+> Free Hajj and Umrah guides, duas and azkar, Namaz times, Qibla finder, and 384 articles for pilgrims, in simple English. EasyNusuk is an independent community website, not affiliated with the official Nusuk app or the Saudi Ministry of Hajj and Umrah. Community Nusuk key codes from the season that ended 20 December 2026 are kept for reference only.
 
 ## Main pages
 
@@ -268,6 +268,7 @@
 - [Dhikr After Salah: Subhanallah, Alhamdulillah and Allahu Akbar 33 Times](https://easynusuk.com/articles/dhikr-after-salah-subhanallah-33-times/)
 - [Dua After Adhan: Allahumma Rabba Hadzihid Da'watit Tammah, Meaning and Reward](https://easynusuk.com/articles/dua-after-adhan-meaning/)
 - [Rabbana Atina Fid Dunya Hasanah: Meaning and When to Say It](https://easynusuk.com/articles/rabbana-atina-fid-dunya-hasanah-meaning/)
+- [Complete Guide to Daily Duas and Azkar: What to Say Morning, Evening and Through the Day](https://easynusuk.com/articles/daily-duas-and-azkar-guide/)
 
 ## Duas articles
 

@@ -1,6 +1,6 @@
 # EasyNusuk
 
-> Free Hajj and Umrah guides, duas and azkar, Namaz times, Qibla finder, and 384 articles for pilgrims, in simple English. EasyNusuk is an independent community website, not affiliated with the official Nusuk app or the Saudi Ministry of Hajj and Umrah. Community Nusuk key codes from the season that ended 20 December 2026 are kept for reference only.
+> Free Hajj and Umrah guides, duas and azkar, Namaz times, Qibla finder, and 386 articles for pilgrims, in simple English. EasyNusuk is an independent community website, not affiliated with the official Nusuk app or the Saudi Ministry of Hajj and Umrah. Community Nusuk key codes from the season that ended 20 December 2026 are kept for reference only.
 
 ## Main pages
 
@@ -11,6 +11,7 @@
 
 ## Umrah articles
 
+- [Ramadan Umrah Cost from USA 2027: Prices by Ashra, Room Type and Hotel Distance](https://easynusuk.com/articles/ramadan-umrah-cost-from-usa-2027/)
 - [Umrah Cost from Miami: 2027 Packages, Flights and Total Budget in USD](https://easynusuk.com/articles/umrah-cost-from-miami/)
 - [Umrah Cost from Boston: 2027 Packages, Flights and Total Budget in USD](https://easynusuk.com/articles/umrah-cost-from-boston/)
 - [Umrah Cost from Seattle: 2027 Packages, Flights and Total Budget in USD](https://easynusuk.com/articles/umrah-cost-from-seattle/)
@@ -312,6 +313,7 @@
 
 ## Prayer articles
 
+- [How to Perform Salah Step by Step: Wudu, Rak'ahs and What to Say in Each Position](https://easynusuk.com/articles/how-to-perform-salah-step-by-step/)
 - [Duha Prayer: How Many Rakahs, the Best Time and Its Rewards](https://easynusuk.com/articles/duha-prayer-how-many-rakahs/)
 - [The 12 Sunnah Rawatib Prayers: Rakas Before and After Each Fard](https://easynusuk.com/articles/sunnah-rawatib-prayers-12-rakahs/)
 - [Witr Prayer: How Many Rakahs, When to Pray It and the Dua al-Qunut](https://easynusuk.com/articles/witr-prayer-how-many-rakahs/)
@@ -415,7 +417,7 @@
 - [Umrah Travel Insurance: What the Visa Covers and What It Does Not](https://easynusuk.com/articles/umrah-travel-insurance/)
 - [Umrah on a Layover: The 96-Hour Saudi Transit Visa Explained](https://easynusuk.com/articles/umrah-visa-transit-layover/)
 - [Umrah Visa Rejected? Common Reasons & How to Reapply](https://easynusuk.com/articles/umrah-visa-rejected/)
-- [Umrah Visa for UK & US Citizens — eVisa Steps](https://easynusuk.com/articles/umrah-visa-uk-us/)
+- [Umrah Visa for UK, US and Canadian Citizens: eVisa Steps](https://easynusuk.com/articles/umrah-visa-uk-us/)
 - [Umrah Visa Fees 2026 — Cost, Types & How to Apply](https://easynusuk.com/articles/visa-fees/)
 - [Umrah Visa 2026: Types, Requirements and How to Apply](https://easynusuk.com/articles/umrah-visa/)
 

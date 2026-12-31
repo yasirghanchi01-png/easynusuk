@@ -1,6 +1,6 @@
 # EasyNusuk
 
-> Free Hajj and Umrah guides, duas and azkar, Namaz times, Qibla finder, and 386 articles for pilgrims, in simple English. EasyNusuk is an independent community website, not affiliated with the official Nusuk app or the Saudi Ministry of Hajj and Umrah. Community Nusuk key codes from the season that ended 20 December 2026 are kept for reference only.
+> Free Hajj and Umrah guides, duas and azkar, Namaz times, Qibla finder, and 387 articles for pilgrims, in simple English. EasyNusuk is an independent community website, not affiliated with the official Nusuk app or the Saudi Ministry of Hajj and Umrah. Community Nusuk key codes from the season that ended 20 December 2026 are kept for reference only.
 
 ## Main pages
 
@@ -325,6 +325,7 @@
 
 ## Ramadan articles
 
+- [Ramadan Fasting: Complete Guide to Suhoor, Iftar, Exemptions and Making Up Missed Fasts](https://easynusuk.com/articles/ramadan-fasting-complete-guide/)
 - [Taraweeh Prayer: How Many Rakahs, 8 or 20, and How It Is Prayed in Makkah and Madinah](https://easynusuk.com/articles/taraweeh-prayer-how-many-rakahs/)
 - [Laylat al-Qadr: When the Night of Decree Falls, the Dua to Say and How to Seek It in the Last Ten Nights](https://easynusuk.com/articles/laylat-al-qadr/)
 - [Six Fasts of Shawwal: The Reward of Fasting a Whole Year, When to Keep Them and the Qada Question](https://easynusuk.com/articles/six-fasts-of-shawwal/)

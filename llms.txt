@@ -5,6 +5,9 @@
 ## Main pages
 
 - [Homepage](https://easynusuk.com/): guides, azkar, Namaz times, Qibla, Q&A, quiz
+- [Umrah Guides](https://easynusuk.com/umrah-guides/): costs, visa, Rawdah, hotels, Nusuk app
+- [Ramadan Umrah 2027](https://easynusuk.com/ramadan-umrah/): Ramadan travel, fasting, worship
+- [Hajj Guides](https://easynusuk.com/hajj-guides/): Hajj 2027 planning and the days of Hajj
 - [About EasyNusuk](https://easynusuk.com/about/)
 - [Privacy Policy](https://easynusuk.com/privacy/)
 - [Sitemap](https://easynusuk.com/sitemap.xml)
